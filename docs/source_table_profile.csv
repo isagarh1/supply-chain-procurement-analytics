@@ -1,0 +1,9 @@
+File,Rows,Columns,Null_Cells,Duplicate_Key_Rows
+Dim_Buyer.csv,15,4,0,0
+Dim_Carrier.csv,8,5,0,0
+Dim_Category.csv,8,1,0,0
+Dim_Products.csv,96,7,0,0
+Dim_Supplier.csv,48,16,0,0
+Dim_Warehouse.csv,10,6,0,0
+Fact_Procurement.csv,1375,23,1414,0
+Fact_Procurement_Target.csv,96,3,0,0

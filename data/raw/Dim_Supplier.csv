@@ -1,0 +1,49 @@
+﻿Supplier_ID,Supplier_Name,Supplier_Tier,Primary_Category,City,State,Region,Country,Contract_Start,Contract_End,Risk_Level,Supplier_Rating,Quality_Score,Delivery_Score,Financial_Stability_Score,Last_Assessment_Date
+SUP001,Vertex Manufacturing,Standard,Packaging Materials,Ahmedabad,Gujarat,West,India,02-09-2024,17-03-2026,Medium,4.7,90,82,83,22-02-2025
+SUP002,Sapphire Manufacturing,Preferred,Industrial Components,Ludhiana,Punjab,North,India,06-09-2024,31-07-2026,Medium,2.9,81,78,90,01-12-2025
+SUP003,NexGen Procure Solutions,Standard,Electrical & Electronics,Rajkot,Gujarat,West,India,15-03-2024,06-05-2026,Medium,4,85,89,81,10-07-2025
+SUP004,Apex Enterprises,Standard,Safety Supplies,Surat,Gujarat,West,India,01-05-2024,27-02-2026,Low,4.8,94,88,94,02-04-2025
+SUP005,Vertex TradeWorks,Standard,Office & IT Supplies,Indore,Madhya Pradesh,Central,India,19-05-2024,08-12-2025,Low,4.1,92,96,89,20-12-2025
+SUP006,Frontier Components,Standard,Automotive Parts,Gurugram,Haryana,North,India,02-07-2024,02-10-2026,Low,4.5,95,86,83,25-08-2025
+SUP007,Nova Supply Co,Preferred,Maintenance & Tools,Ludhiana,Punjab,North,India,20-09-2024,12-08-2026,Medium,4.8,89,88,81,04-07-2025
+SUP008,Allied Industrial Supplies,Standard,Medical & Hygiene Supplies,Coimbatore,Tamil Nadu,South,India,02-08-2024,03-07-2026,Medium,3.9,86,73,80,04-09-2025
+SUP009,Pioneer Materials,Preferred,Packaging Materials,Hyderabad,Telangana,South,India,18-06-2024,13-11-2026,Medium,3.8,93,82,86,02-04-2025
+SUP010,Pioneer Systems,Standard,Industrial Components,Hyderabad,Telangana,South,India,23-01-2024,21-10-2025,Medium,4,84,83,94,14-05-2025
+SUP011,Trident Components,Preferred,Electrical & Electronics,Gurugram,Haryana,North,India,06-08-2024,07-04-2026,Low,4.5,88,89,91,16-12-2025
+SUP012,Rapid Materials,Strategic,Safety Supplies,Jaipur,Rajasthan,North,India,13-09-2024,26-06-2026,Medium,3.6,85,79,78,25-11-2025
+SUP013,Fusion Enterprises,Strategic,Office & IT Supplies,Pune,Maharashtra,West,India,09-05-2024,13-05-2026,Medium,4.2,97,82,82,11-02-2025
+SUP014,Everline Logistics Supply,Preferred,Automotive Parts,Mumbai,Maharashtra,West,India,17-09-2024,15-04-2026,Low,4.1,90,86,94,03-10-2025
+SUP015,Metro Distribution,Standard,Maintenance & Tools,Kochi,Kerala,South,India,19-08-2024,23-05-2026,Medium,4.2,82,78,90,05-10-2025
+SUP016,Allied Manufacturing,Strategic,Medical & Hygiene Supplies,Rajkot,Gujarat,West,India,15-03-2024,27-01-2026,Medium,3.9,72,87,82,02-06-2025
+SUP017,Rapid TradeWorks,Standard,Packaging Materials,Surat,Gujarat,West,India,25-05-2024,23-10-2026,Low,4.5,91,83,97,23-10-2025
+SUP018,Metro Supply Co,Preferred,Industrial Components,Vadodara,Gujarat,West,India,01-02-2024,28-03-2026,Medium,4.9,92,86,83,22-11-2025
+SUP019,Metro Components,Strategic,Electrical & Electronics,Kolkata,West Bengal,East,India,03-01-2024,01-08-2025,Low,4.6,97,94,80,21-12-2025
+SUP020,Frontier Manufacturing,Standard,Safety Supplies,Lucknow,Uttar Pradesh,North,India,21-10-2024,05-01-2027,Low,4.6,88,94,92,21-08-2025
+SUP021,Zenith Systems,Standard,Office & IT Supplies,Chennai,Tamil Nadu,South,India,17-04-2024,23-06-2026,Medium,3.6,82,75,85,17-08-2025
+SUP022,Prime Materials,Standard,Automotive Parts,Bhopal,Madhya Pradesh,Central,India,07-02-2024,13-12-2025,Medium,4.4,78,80,92,24-02-2025
+SUP023,NexGen Materials,Standard,Maintenance & Tools,Rajkot,Gujarat,West,India,04-09-2024,14-04-2026,Low,3.3,91,80,97,06-04-2025
+SUP024,Vertex Materials,Standard,Medical & Hygiene Supplies,Indore,Madhya Pradesh,Central,India,13-08-2024,18-09-2026,Medium,4.6,81,94,71,12-06-2025
+SUP025,Everline Systems,Preferred,Packaging Materials,Coimbatore,Tamil Nadu,South,India,20-05-2024,21-05-2026,Medium,4,77,81,84,22-08-2025
+SUP026,Orbit Logistics Supply,Preferred,Industrial Components,Ahmedabad,Gujarat,West,India,25-06-2024,04-06-2026,Medium,3.6,91,63,94,17-04-2025
+SUP027,Allied Commercials,Standard,Electrical & Electronics,Indore,Madhya Pradesh,Central,India,24-05-2024,08-03-2026,Medium,3.8,91,73,82,09-08-2025
+SUP028,Vector Components,Preferred,Safety Supplies,Bengaluru,Karnataka,South,India,08-01-2024,31-07-2025,Medium,3.3,82,73,92,13-06-2025
+SUP029,Rapid Manufacturing,Standard,Office & IT Supplies,Delhi,Delhi,North,India,22-05-2024,16-04-2026,Medium,3.2,78,67,95,24-07-2025
+SUP030,NexGen Commercials,Standard,Automotive Parts,Mumbai,Maharashtra,West,India,01-03-2024,08-01-2026,Medium,3.6,86,71,85,09-04-2025
+SUP031,ZENITH INDUSTRIAL SUPPLIES,Standard,Maintenance & Tools,Mumbai,Maharashtra,West,India,04-02-2024,09-04-2026,Medium,4.2,84,81,72,05-11-2025
+SUP032,Trident Procure Solutions,Preferred,Medical & Hygiene Supplies,Kolkata,West Bengal,East,India,06-05-2024,04-01-2026,Medium,4.4,90,85,86,10-04-2025
+SUP033,Delta Systems,Standard,Packaging Materials,Bhopal,Madhya Pradesh,Central,India,15-03-2024,20-02-2026,Medium,3.5,77,98,81,06-09-2025
+SUP034,Everline Procure Solutions,Strategic,Industrial Components,Hyderabad,Telangana,South,India,04-10-2024,09-10-2026,Low,4.7,80,97,89,09-02-2025
+SUP035,Apex Distribution,Standard,Electrical & Electronics,Hyderabad,Telangana,South,India,14-05-2024,02-01-2026,Medium,4.7,90,86,84,17-07-2025
+SUP036,Allied Supply Co,Standard,Safety Supplies,Coimbatore,Tamil Nadu,South,India,23-04-2024,31-07-2026,Medium,4.1,95,86,80,02-10-2025
+SUP037,Everline Components,Standard,Office & IT Supplies,Surat,Gujarat,West,India,22-09-2024,09-04-2026,Medium,3.8,94,79,85,24-05-2025
+SUP038,Vector Supply Co,Standard,Automotive Parts,Vadodara,Gujarat,West,India,07-08-2024,12-06-2026,Medium,3.6,81,93,88,09-02-2025
+SUP039,Metro Commercials,Standard,Maintenance & Tools,Kolkata,West Bengal,East,India,19-09-2024,23-02-2027,Medium,3.5,98,73,80,18-06-2025
+SUP040,Rapid Commercials,Standard,Medical & Hygiene Supplies,Lucknow,Uttar Pradesh,North,India,01-10-2024,07-04-2026,Medium,4.8,89,93,79,22-10-2025
+SUP041,Apex TradeWorks,Strategic,Packaging Materials,Kolkata,West Bengal,East,India,15-01-2024,31-03-2026,Medium,4.1,81,75,84,20-08-2025
+SUP042,Pioneer TradeWorks,Strategic,Industrial Components,Bengaluru,Karnataka,South,India,11-10-2024,15-03-2027,Medium,4.2,89,91,83,24-07-2025
+SUP043,Everline Supply Co,Preferred,Electrical & Electronics,Kochi,Kerala,South,India,22-07-2024,09-02-2026,Low,4.7,88,91,86,19-08-2025
+SUP044,Sapphire Procure Solutions,Strategic,Safety Supplies,Surat,Gujarat,West,India,06-01-2024,18-08-2025,Low,4.4,89,89,88,19-09-2025
+SUP045,Summit Manufacturing,Standard,Office & IT Supplies,Coimbatore,Tamil Nadu,South,India,15-04-2024,02-10-2025,Medium,3.7,81,77,78,13-11-2025
+SUP046,Nova Distribution,Strategic,Automotive Parts,Indore,Madhya Pradesh,Central,India,11-02-2024,12-07-2025,Medium,3.7,83,97,77,05-03-2025
+SUP047,CoreLink Supply Co,Preferred,Maintenance & Tools,Delhi,Delhi,North,India,05-06-2024,02-09-2026,Medium,3.8,85,70,79,02-08-2025
+SUP048,Everline Enterprises,Standard,Medical & Hygiene Supplies,Noida,Uttar Pradesh,North,India,11-09-2024,02-10-2026,Low,4.5,99,78,94,25-12-2025

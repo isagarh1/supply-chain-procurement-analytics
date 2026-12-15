@@ -1,0 +1,9 @@
+Carrier_Name,SLA_On_Time_Target,Delivered,On_Time,Average_Transit_Days,Actual_OTD_Pct,Carrier_SLA_Pct,Gap_vs_SLA_pp
+GATI Industrial,0.90,247,143,7.91,57.89,90.00,-32.11
+RailCargo Connect,0.87,120,71,8.27,59.17,87.00,-27.83
+TCI Express,0.92,223,134,8.03,60.09,92.00,-31.91
+Safexpress,0.93,133,83,8.14,62.41,93.00,-30.59
+VRL Logistics,0.89,120,76,8.28,63.33,89.00,-25.67
+SwiftHaul Logistics,0.88,253,171,8.07,67.59,88.00,-20.41
+BlueDart Freight,0.94,105,75,7.38,71.43,94.00,-22.57
+Delhivery B2B,0.91,141,102,7.50,72.34,91.00,-18.66
